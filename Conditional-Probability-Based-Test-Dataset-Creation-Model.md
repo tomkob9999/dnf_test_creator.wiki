@@ -99,13 +99,19 @@ _['a', 'f']_
 _['b', 'f']_
 
 ***
+# Use Cases:
 
+## Case when the actions are different for some conditions => Use IF-ELSE to the result of separate conditions.  The number of test datasets will linearly increase by adding up the number of conditions.
 
+![aa4](https://github.com/tomkob9999/dnf_test_creator/assets/96751911/bcbbfb59-a4a0-4a77-aea1-ac2cebf1e7e9)
 
+## Case when negative conditions exist with positive conditions for the same values.
+
+(a & b) | (!a & c) -> (a & b) | (na & c)
 ***
 
 
-
+Links to the automating implementation of this model
 
 
 ***
