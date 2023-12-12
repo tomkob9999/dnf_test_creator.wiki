@@ -113,7 +113,8 @@ _['b', 'f']_
 
 Links to the automating implementation of this model
 
+[
+***](https://github.com/tomkob9999/dnf_test_creator)
 
-***
-
+Also, the regression version of this model is there.  The model generate the Boolean expression from the input datasets instead.
 
