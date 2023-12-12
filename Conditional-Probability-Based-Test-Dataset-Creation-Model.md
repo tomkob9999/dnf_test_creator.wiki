@@ -11,7 +11,7 @@ For example,
 
   All of them have 90% cancer of testing.
 
-  But Case 2-20 Mau pass 99.5% if Case 1 is passed already.
+  But Case 2-20 may pass 99.5% if Case 1 is passed already.
 
 
 ***
@@ -130,6 +130,6 @@ Links to the automating implementation of this model
 
 [DNF_RegressionSolver.py](https://github.com/tomkob9999/dnf_test_creator/blob/main/DNF_RegressionSolver.py)
 
-Also, the regression version of this model is there.  The model generate the Boolean expression from the input datasets instead.
+Also, the regression version of this model is on the site.  The model generates the Boolean expression from the input datasets instead.
 
 [DNF_RegressionSolveV2.py](https://github.com/tomkob9999/dnf_test_creator/blob/main/DNF_RegressionSolveV2.py)
