@@ -1,7 +1,7 @@
 
-## What is Conditional Probability Based Test Dataset Creation Model? 
+# What is Conditional Probability Based Test Dataset Creation Model? 
 
-### The model is to apply conditional probability to limit the number of logical test datasets.  By using the conditional probability, the small number of datasets can cover most of Cartesian product patterns and probably all the realistic test scenarios.
+## The model is to apply conditional probability to limit the number of logical test datasets.  By using the conditional probability, the small number of datasets can cover most of Cartesian product patterns and probably all the realistic test scenarios.
 
 * Cartesian product means all the combinations (like SQL JOIN without connecting keys)
 
