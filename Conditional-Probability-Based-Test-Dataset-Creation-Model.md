@@ -48,6 +48,66 @@ Assumptions:##
 
 ***
 
+# What Are the Approaches?
 
+## Approaches:
+
+### * Simplification and DNF conversion
+
+_a | (a & b) -- Absorption Law ---> a_
+_a & (b | (c | d) & e)) & f -- To DNF --> (a & b & f | (a & c & e & f) | a & d & e & f)_
+
+### * Use the boundary approach so that only true/false boundary cases are created under AND clause within DNF, and the rest are guaranted to pass.
+
+![aa3](https://github.com/tomkob9999/dnf_test_creator/assets/96751911/95a28c00-e7c8-4ef4-93ae-61cf50379973)
+
+***
+
+# What Are the Achievements?
+
+## As a result, this model achieves:
+
+### Only a small number of test datasets are created, and they can cover all the Cartesian test datasets with very high probability.
+
+_The number of test cases created with grow only linearly - O(n) - whereas Cartesian products increase exponentially.  Here are figures based on experiments._
+  _3 Boolean variables -> 8 cases_
+  _20 Boolean variables -> 1048576 cases_
+
+***
+Sample Result# 
+
+## The sample result from the previous example:
+
+### The input Boolean expression:
+
+_a | ((b | c) & d) | ((e | f) & g) | (((h | j)) & k & l) | (o & p & b)_
+
+### Output:
+
+_Suggested True Test Cases - 3_
+_--------_
+_['a', 'b', 'f']_
+_['a', 'c', 'e', 'f']_
+_['a', 'd', 'e', 'f']_
+
+_Suggested False Test Cases - 5_
+_--------_
+_['a', 'b']_
+_['a', 'c', 'f']_
+_['a', 'e', 'f']_
+_['a', 'f']_
+_['b', 'f']_
+
+***
+
+
+
+***
+
+
+
+
+
+***
 
 
