@@ -11,7 +11,7 @@ For example,
 
   All of them have 90% cancer of testing.
 
-  But Case 2-20 may pass 99.5% if Case 1 is passed already.
+  But Case 2-10 may pass 99.5% if Case 1 is passed already.
 
 
 ***
