@@ -10,6 +10,10 @@ For example,
   All of them have 90% cancer of testing.
   But Case 2-20 Mau pass 99.5% if Case 1 is passed already.
 
+
+***
+
+
 # What is the General Approach?
 
 ## The general approach is to generate test datasets from a Boolean expression tat is composed on AND/OR.
