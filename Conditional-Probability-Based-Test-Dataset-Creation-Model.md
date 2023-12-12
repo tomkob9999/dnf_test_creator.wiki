@@ -6,8 +6,11 @@
 * Cartesian product means all the combinations (like SQL JOIN without connecting keys)
 
 For example,
+
   There are 10 test cases Case 1 to 10.
+
   All of them have 90% cancer of testing.
+
   But Case 2-20 Mau pass 99.5% if Case 1 is passed already.
 
 
@@ -31,18 +34,20 @@ For example,
 * Boolean variables have only TRUE/FALSE values.
 
 They increase exponentially - O(2^n).
+
     3 Boolean variables -> 8 cases
+
     20 Boolean variables -> 1048576 cases
 
 
 ***
 
-What Are the Assumptions?# 
+# What Are the Assumptions?
 
-Assumptions:## 
+## Assumptions:
 
 ### * Any if-else statements can be converted into Boolean expressions, and any Boolean expressions can be converted to DNF(Disjunctive normal form).
-### * Some test case have more chance of succeeding if certain test cases have already passed.
+### * Some test case have more chance of succeeding if certain test datasets have already passed.
 
 ![aa2](https://github.com/tomkob9999/dnf_test_creator/assets/96751911/5b05479c-a25f-493d-be10-6aee4c6234fc)
 
@@ -55,6 +60,7 @@ Assumptions:##
 ### * Simplification and DNF conversion
 
 _a | (a & b) -- Absorption Law ---> a_
+
 _a & (b | (c | d) & e)) & f -- To DNF --> (a & b & f | (a & c & e & f) | a & d & e & f)_
 
 ### * Use the boundary approach so that only true/false boundary cases are created under AND clause within DNF, and the rest are guaranted to pass.
@@ -70,7 +76,10 @@ _a & (b | (c | d) & e)) & f -- To DNF --> (a & b & f | (a & c & e & f) | a & d &
 ### Only a small number of test datasets are created, and they can cover all the Cartesian test datasets with very high probability.
 
 _The number of test cases created with grow only linearly - O(n) - whereas Cartesian products increase exponentially.  Here are figures based on experiments._
+
   _3 Boolean variables -> 8 cases_
+
+
   _20 Boolean variables -> 1048576 cases_
 
 ***
@@ -86,16 +95,22 @@ _a | ((b | c) & d) | ((e | f) & g) | (((h | j)) & k & l) | (o & p & b)_
 
 _Suggested True Test Cases - 3_
 
-_['a', 'b', 'f']_
-_['a', 'c', 'e', 'f']_
+_['a', 'b', 'f’]_
+
+_['a', 'c', 'e', 'f’]_
+
 _['a', 'd', 'e', 'f']_
 
 _Suggested False Test Cases - 5_
 
-_['a', 'b']_
-_['a', 'c', 'f']_
-_['a', 'e', 'f']_
-_['a', 'f']_
+_['a', 'b’]_
+
+_['a', 'c', 'f’]_
+
+_['a', 'e', 'f’]_
+
+_['a', 'f’]_
+
 _['b', 'f']_
 
 ***
