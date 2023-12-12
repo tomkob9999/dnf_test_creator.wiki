@@ -85,13 +85,13 @@ _a | ((b | c) & d) | ((e | f) & g) | (((h | j)) & k & l) | (o & p & b)_
 ### Output:
 
 _Suggested True Test Cases - 3_
-_--------_
+
 _['a', 'b', 'f']_
 _['a', 'c', 'e', 'f']_
 _['a', 'd', 'e', 'f']_
 
 _Suggested False Test Cases - 5_
-_--------_
+
 _['a', 'b']_
 _['a', 'c', 'f']_
 _['a', 'e', 'f']_
