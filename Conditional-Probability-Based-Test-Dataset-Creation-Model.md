@@ -21,6 +21,33 @@ For example,
 ![aaa](https://github.com/tomkob9999/dnf_test_creator/assets/96751911/75ce13d6-04fa-4a5e-94cc-6a150c0502cc)
 
 
+***
+
+
+# What is the Challenge?
+
+## The challenge is that there are too many datasets created based on combinations of conditions.
+
+* Boolean variables have only TRUE/FALSE values.
+
+They increase exponentially - O(2^n).
+    3 Boolean variables -> 8 cases
+    20 Boolean variables -> 1048576 cases
+
+
+***
+
+What Are the Assumptions?# 
+
+Assumptions:## 
+
+### * Any if-else statements can be converted into Boolean expressions, and any Boolean expressions can be converted to DNF(Disjunctive normal form).
+### * Some test case have more chance of succeeding if certain test cases have already passed.
+
+![aa2](https://github.com/tomkob9999/dnf_test_creator/assets/96751911/5b05479c-a25f-493d-be10-6aee4c6234fc)
+
+***
+
 
 
 
