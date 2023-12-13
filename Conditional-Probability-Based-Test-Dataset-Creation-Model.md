@@ -9,7 +9,7 @@ For example,
 
   There are 10 test cases Case 1 to 10.
 
-  All of them have 90% cancer of testing.
+  All of them have 50% chance of passing.
 
   But Case 2-10 may pass 99.5% if Case 1 is passed already.
 
