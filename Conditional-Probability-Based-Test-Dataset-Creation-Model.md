@@ -83,7 +83,7 @@ _The number of test cases created with grow only linearly - O(n) - whereas Carte
   _20 Boolean variables -> 1048576 cases_
 
 ***
-Sample Result# 
+# Sample Result
 
 ## The sample result from the previous example:
 
