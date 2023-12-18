@@ -78,6 +78,8 @@ _a & (b | (c | d) & e)) & f -- To DNF --> (a & b & f) | (a & c & e & f) | (a & d
 
 _The number of test cases created with grow only linearly - O(n) - whereas Cartesian products increase exponentially.  Here are figures based on experiments._
 
+Below is a sample test dataset of (a & b & c & d & e).  The full combinations of 36 rows exist.  6 rows have been selected by the model.  It shows that the selected 6 shows irregularity when the expression has been altered by switching AND and OR, removing variables and replacing the condition as NOT().
+
 ![aa6](https://github.com/tomkob9999/dnf_test_creator/assets/96751911/0e293650-83e2-4b2f-b813-c7fb6bfb1988)
 
 
