@@ -1,5 +1,5 @@
 
-# What is Logical Test Data Approximation Model? 
+# What is Logic Test Data Approximation Model? 
 
 ## The model is to use a logical reasoning approach to reduce the dataset used to test logical expressions.  By using logical reasoning, the small number of datasets can cover most of full patterns, which is dataset obtained as Cartesian products of input conditions.
 
