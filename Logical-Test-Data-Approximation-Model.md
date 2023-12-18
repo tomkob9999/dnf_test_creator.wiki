@@ -1,7 +1,7 @@
 
-# What is Conditional Probability Based Test Dataset Creation Model? 
+# What is Logical Test Data Approximation Model? 
 
-## The model is to apply conditional probability to limit the number of logical test datasets.  By using the conditional probability, the small number of datasets can cover most of Cartesian product patterns and probably all the realistic test scenarios.
+## The model is to use a logical reasoning approach to reduce the dataset used to test logical expressions.  By using logical reasoning, the small number of datasets can cover most of full patterns, which is dataset obtained as Cartesian products of input conditions.
 
 * Cartesian product means all the combinations (like SQL JOIN without connecting keys)
 
@@ -11,7 +11,7 @@ For example,
 
   All of them have 50% chance of passing.
 
-  But Case 2-10 may pass 99.5% if Case 1 is passed already.
+  But Case 2-10 are likely to pass if the Case 1 is passed and it is in the approximated test dataset.
 
 
 ***
