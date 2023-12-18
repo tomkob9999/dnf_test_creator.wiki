@@ -9,9 +9,9 @@ For example,
 
   There are 10 test cases Case 1 to 10.
 
-  All of them have 50% chance of passing.
+  All of them have fair chance of passing.
 
-  But Case 2-10 are likely to pass if the Case 1 is passed and it is in the approximated test dataset.
+  But Case 2-10 are high chance of passing if the Case 1 is passed and it is in the approximated test dataset.
 
 
 ***
