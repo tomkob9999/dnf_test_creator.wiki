@@ -140,8 +140,11 @@ _[]_
 
 Links to the automating implementation of this model
 
-[DNF_RegressionSolver.py](https://github.com/tomkob9999/dnf_test_creator/blob/main/DNF_RegressionSolver.py)
+DNF_RegressionSolverV2.py
+
+https://github.com/tomkob9999/dnf_test_creator
+
 
 Also, the regression version of this model is on the site.  The model generates the Boolean expression from the input datasets instead.
 
-[DNF_RegressionSolveV2.py](https://github.com/tomkob9999/dnf_test_creator/blob/main/DNF_RegressionSolveV2.py)
+DNF_RegressionSolveV2.py
