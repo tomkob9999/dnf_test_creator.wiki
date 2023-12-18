@@ -67,6 +67,9 @@ _a & (b | (c | d) & e)) & f -- To DNF --> (a & b & f) | (a & c & e & f) | (a & d
 
 ![aa3](https://github.com/tomkob9999/dnf_test_creator/assets/96751911/95a28c00-e7c8-4ef4-93ae-61cf50379973)
 
+![aa5](https://github.com/tomkob9999/dnf_test_creator/assets/96751911/51ccae82-7a29-49c8-b236-2431c1a66f8d)
+
+
 ***
 
 # What Are the Achievements?
