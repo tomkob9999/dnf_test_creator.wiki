@@ -1,7 +1,7 @@
 
 # What is Logic Test Dataset Approximation Model? 
 
-## The model is to use a logical reasoning approach to reduce the dataset used to test logical expressions.  By using logical reasoning, the small number of datasets can cover most of full patterns, which is dataset obtained as Cartesian products of input conditions.
+## The model is to use an approach to reduce the dataset used to test logical expressions.  By using logical reasoning, the small number of datasets can virtually represent the whole full patterns, which is dataset obtained as Cartesian products of input conditions, by selecting only the value adding rows.  The approach is to simulate lossy data compression techniques like FFT or PCA.
 
 * Cartesian product means all the combinations (like SQL JOIN without connecting keys)
 
