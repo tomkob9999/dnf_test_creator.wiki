@@ -94,26 +94,57 @@ _a | ((b | c) & d) | ((e | f) & g) | (((h | j)) & k & l) | (o & p & b)_
 
 ### Output:
 
-_Suggested True Test Cases - 3_
+_Suggested True Test Cases - 8_
 
-_['a', 'b', 'f’]_
+_--------_
 
-_['a', 'c', 'e', 'f’]_
+_['a’]_
 
-_['a', 'd', 'e', 'f']_
+_['b', 'd’]_
 
-_Suggested False Test Cases - 5_
+_['c', 'd’]_
 
-_['a', 'b’]_
+_['e', 'g’]_
 
-_['a', 'c', 'f’]_
+_['f', 'g’]_
 
-_['a', 'e', 'f’]_
+_['h', 'k', 'l’]_
 
-_['a', 'f’]_
+_['j', 'k', 'l’]_
 
-_['b', 'f']_
+_['o', 'p']_
 
+_Suggested False Test Cases - 14_
+
+_--------_
+
+_['b’]_
+
+_['c’]_
+
+_['d’]_
+
+_['e’]_
+
+_['f’]_
+
+_['g’]_
+
+_['h', 'k’]_
+
+_['h', 'l’]_
+
+_['j', 'k’]_
+
+_['j', 'l’]_
+
+_['k', 'l’]_
+
+_['o’]_
+
+_['p’]_
+
+_[]_
 ***
 # Use Cases:
 
