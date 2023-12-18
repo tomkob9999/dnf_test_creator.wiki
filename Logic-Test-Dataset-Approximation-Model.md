@@ -1,7 +1,7 @@
 
 # What is Logic Test Dataset Approximation Model? 
 
-## The model is to use an approach to reduce the dataset used to test logical expressions.  By using logical reasoning, the small number of datasets can virtually represent the whole full patterns, which is dataset obtained as Cartesian products of input conditions, by selecting only the value adding rows.  The approach is to simulate lossy data compression techniques like FFT or PCA.
+## The model is to use an approach to reduce the dataset used to test logical expressions.  By using logical reasoning, the small number of datasets can virtually represent the whole full patterns, which is dataset obtained as Cartesian products of input conditions, by selecting only the value adding rows.  The approach is to simulate lossy data compression techniques like FFT or PCA by abandoning less important data.
 
 * Cartesian product means full combinations (like SQL JOIN without connecting keys)
 
@@ -11,7 +11,7 @@ For example,
 
   All of them have fair chance of passing.
 
-  But Case 2-10 are high chance of passing if the Case 1 is passed and it is in the approximated test dataset.
+  But Case 2-10 are high chance of passing if the Case 1 is passed and it is in the high ranked approximated test dataset.
 
 
 ***
