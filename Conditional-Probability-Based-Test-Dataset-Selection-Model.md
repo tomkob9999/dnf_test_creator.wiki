@@ -140,7 +140,7 @@ _[]_
 
 Links to the automating implementation of this model
 
-DNF_RegressionSolverV2.py
+DNF_TestCreatorV2.py
 
 https://github.com/tomkob9999/dnf_test_creator
 
