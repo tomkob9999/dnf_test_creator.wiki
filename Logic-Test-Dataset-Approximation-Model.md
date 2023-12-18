@@ -65,8 +65,6 @@ _a & (b | (c | d) & e)) & f -- To DNF --> (a & b & f) | (a & c & e & f) | (a & d
 
 ### * Use the boundary approach so that only true/false boundary cases are created under AND clause within DNF, and the rest are guaranted to pass.
 
-![aa3](https://github.com/tomkob9999/dnf_test_creator/assets/96751911/95a28c00-e7c8-4ef4-93ae-61cf50379973)
-
 ![aa5](https://github.com/tomkob9999/dnf_test_creator/assets/96751911/51ccae82-7a29-49c8-b236-2431c1a66f8d)
 
 
@@ -80,11 +78,8 @@ _a & (b | (c | d) & e)) & f -- To DNF --> (a & b & f) | (a & c & e & f) | (a & d
 
 _The number of test cases created with grow only linearly - O(n) - whereas Cartesian products increase exponentially.  Here are figures based on experiments._
 
-  _4 Boolean variables -> 8 cases (16 Cartesian products)_
+![aa6](https://github.com/tomkob9999/dnf_test_creator/assets/96751911/0e293650-83e2-4b2f-b813-c7fb6bfb1988)
 
-  _10 Boolean variables -> 20 cases (1024 Cartesian products)_
-
-  _15 Boolean variables -> 26 cases (32768 Cartesian products)_
 
 ***
 # Sample Result
