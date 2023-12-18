@@ -61,7 +61,7 @@ They increase exponentially - O(2^n).
 
 _a | (a & b) -- Absorption Law ---> a_
 
-_a & (b | (c | d) & e)) & f -- To DNF --> (a & b & f | (a & c & e & f) | a & d & e & f)_
+_a & (b | (c | d) & e)) & f -- To DNF --> (a & b & f) | (a & c & e & f) | (a & d & e & f)_
 
 ### * Use the boundary approach so that only true/false boundary cases are created under AND clause within DNF, and the rest are guaranted to pass.
 
@@ -77,10 +77,11 @@ _a & (b | (c | d) & e)) & f -- To DNF --> (a & b & f | (a & c & e & f) | a & d &
 
 _The number of test cases created with grow only linearly - O(n) - whereas Cartesian products increase exponentially.  Here are figures based on experiments._
 
-  _3 Boolean variables -> 8 cases_
+  _4 Boolean variables -> 8 cases (16 Cartesian products)_
 
+  _10 Boolean variables -> 20 cases (1024 Cartesian products)_
 
-  _20 Boolean variables -> 1048576 cases_
+  _15 Boolean variables -> 26 cases (32768 Cartesian products)_
 
 ***
 # Sample Result
