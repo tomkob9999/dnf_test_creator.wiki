@@ -132,11 +132,11 @@ _[]_
 
 # How Ranks Work?
 
-## Rank 0 are made of true rows from simplified DNF and the false rows that are 1 condition missing from the true rows.  Rank 0 is considered minimal test dataset.
+### Rank 0 are made of true rows from simplified DNF and the false rows that are 1 condition missing from the true rows.  Rank 0 is considered minimal test dataset.
 
-## Rank 1 are the dataset that are derived by mutating one variable from Rank 0.  Rank 1 is better to do, especially when there are about 6 or less variables.
+### Rank 1 are the dataset that were derived by mutating one variable from Rank 0.  Rank 1 is better to do unless there are many in the input Boolean expression, and the Rank 1 have too many rows to test.
 
-## Rank 2 or above are also the dataset that are derived by mutating the dataset of 1 rank above.  These are less important as the rank is higher.
+### Rank 2 or above are also the dataset that were derived by mutating the dataset of 1 rank above.  These are less important as the rank is higher.
 
 
 ***
