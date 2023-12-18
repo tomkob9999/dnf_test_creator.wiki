@@ -69,7 +69,6 @@ Below is a sample test dataset of (a & b & c & d & e).  The full combinations of
 
 ![aa5](https://github.com/tomkob9999/dnf_test_creator/assets/96751911/51ccae82-7a29-49c8-b236-2431c1a66f8d)
 
-
 ***
 
 # What Are the Achievements?
@@ -127,6 +126,19 @@ _['k', 'l’],_
 _['o’],_ 
 _['p’],_ 
 _[]_
+
+
+***
+
+# How Ranks Work?
+
+## Rank 0 are made of true rows from simplified DNF and the false rows that are 1 condition missing from the true rows.  Rank 0 is considered minimal test dataset.
+
+## Rank 1 are the dataset that are derived by mutating one variable from Rank 0.  Rank 1 is better to do, especially when there are about 6 or less variables.
+
+## Rank 2 or above are also the dataset that are derived by mutating the dataset of 1 rank above.  These are less important as the rank is higher.
+
+
 ***
 # Use Cases:
 
