@@ -60,9 +60,9 @@ _a | (a & b) -- Absorption Law ---> a_
 
 _a & (b | (c | d) & e)) & f -- To DNF --> (a & b & f) | (a & c & e & f) | (a & d & e & f)_
 
-### * Use the boundary approach so that only true/false boundary cases are created under AND clause within DNF, and the rest are guaranted to pass.
+### * Use the boundary approach so that true/false boundary cases are first derived as Rank 0 dataset.  Then the latter data are tagged higher ranks based on the distance from Rank 0 data.
 
-Below is a sample test dataset of (a & b & c & d & e).  The full combinations of 32 rows exist.  6 rows have been selected by the model (1 true in blue and 5 false in orange).  It shows that the selected 6 rows catches irregularity in all cases when the expression has been altered anyhow by switching AND and OR, removing variables and replacing the condition as NOT().
+Below is a sample test dataset of (a & b & c & d & e).  The full combinations of 32 rows exist.  6 rows have been selected as Rank 0 by the model (1 true in blue and 5 false in orange).  It shows that the selected 6 rows catches irregularity in all cases where the variables and the operators are permutated or reduced.
 
 ![aa5](https://github.com/tomkob9999/dnf_test_creator/assets/96751911/51ccae82-7a29-49c8-b236-2431c1a66f8d)
 
@@ -72,7 +72,7 @@ Below is a sample test dataset of (a & b & c & d & e).  The full combinations of
 
 ## As a result, this model achieves:
 
-### Only a small number of test datasets are created, and they can cover all the Cartesian test datasets with very high probability.
+### Only a small number of test datasets are created Rank 0, and they can cover full combinations of test datasets as long as no new variables are used.
 
 _The number of test cases created with grow only linearly - O(n) - whereas Cartesian products increase exponentially.  Here are figures based on experiments._
 
