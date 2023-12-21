@@ -66,6 +66,8 @@ Below is a sample test dataset of (a & b & c & d & e).  The full combinations of
 
 ![aa5](https://github.com/tomkob9999/dnf_test_creator/assets/96751911/51ccae82-7a29-49c8-b236-2431c1a66f8d)
 
+This can be viewed from the conditional probability perspective.  The true case tests for the false negative for each variable, and each false case tests for the false positive for each variable.  Thus, the remaining test are likely to be passed.
+
 ***
 
 # What Are the Achievements?
